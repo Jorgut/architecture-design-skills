@@ -9,8 +9,9 @@
 | `architectural-design-workflow` | 建筑与室内项目的统一入口：梳理任务、选择设计阶段、协调图纸/分析图/模型并检查交付一致性。 |
 | `space-program` | 计算与审查规划指标、面积配比、停车和容量估算。 |
 | `arch-prompt` | 为建筑、室内和景观概念可视化生成可执行的图像提示词。 |
+| `design-reference` | 多语言检索、验证建筑和空间案例，追溯图片来源，并交接参考图版。 |
 
-`architectural-design-workflow` 是协调入口，`space-program` 与 `arch-prompt` 保持为并列专项技能，避免自动触发失准或无关上下文加载。安装三个目录后，入口可将专项任务交给对应技能；只安装所需技能也可以。
+`architectural-design-workflow` 是协调入口，`space-program`、`arch-prompt` 与 `design-reference` 按需独立安装。协调入口可将专项任务交给已安装的技能。
 
 ## Install
 
@@ -20,9 +21,14 @@
 cp -R skills/architectural-design-workflow ~/.agents/skills/
 cp -R skills/space-program ~/.agents/skills/
 cp -R skills/arch-prompt ~/.agents/skills/
+cp -R skills/design-reference ~/.agents/skills/
 ```
 
 也可以使用支持 Agent Skills 规范的安装器，分别选择 `skills/` 下的技能目录。
+
+## Design Reference
+
+直接说“为 30㎡ 鞋履快闪找案例，重点看陈列与试穿”，或在支持的宿主选择 `design-reference`。检索能力取决于当前宿主，支持公开网页与用户提供资料。验证命令、实查案例与 RED Skill 候选包说明见 [测试记录](tests/design-reference/README.md)。
 
 ## Safety
 
