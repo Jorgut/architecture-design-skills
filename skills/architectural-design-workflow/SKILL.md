@@ -18,10 +18,11 @@ Coordinate architectural and interior work from brief and spatial analysis throu
 
 ## Independent specialist skills
 
-The unified workflow coordinates work; it does not absorb the detailed procedures of specialist skills. Install the three sibling skills from this repository together when you want both direct invocation and coordinated routing.
+The unified workflow coordinates work; it does not absorb the detailed procedures of specialist skills. Install the coordinator and any specialist you need for direct invocation and coordinated routing.
 
 - For area, capacity, ratios, parking, or space-program calculations, use `$space-program` and its references. Its sibling source is `../space-program/SKILL.md`.
 - For architectural/interior/landscape concept-image prompts and image-edit constraints, use `$arch-prompt` and its references. Its sibling source is `../arch-prompt/SKILL.md`.
+- For precedent research, reference image provenance, and case-study comparisons, route to the optional [design-reference skill](../design-reference/SKILL.md). Provide the project brief and constraints, then incorporate sourced findings into the relevant design phase.
 - Keep this skill responsible for the overall brief, selecting and sequencing design phases, CAD/diagram/model handoffs, consistency checks, and delivery boundaries.
 
 If a specialist skill is not installed or discoverable in the current environment, state that limitation and use only the relevant bounded guidance in this coordinator; do not claim that the specialist skill ran.
@@ -30,6 +31,7 @@ If a specialist skill is not installed or discoverable in the current environmen
 
 | User goal | Mode |
 | --- | --- |
+| Precedent search, reference boards, or source tracing | Route to design-reference when available |
 | Area, capacity, ratios, parking, or space brief | Spatial program and analysis |
 | Existing CAD/DWG drawing review or new technical drawing | CAD drafting and drawing QA |
 | Adjacency, zoning, circulation, operations, or concept explanation | Design diagrams |
