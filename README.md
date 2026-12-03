@@ -28,7 +28,7 @@ cp -R skills/design-reference ~/.agents/skills/
 
 ## Design Reference
 
-直接说“为 30㎡ 鞋履快闪找案例，重点看陈列与试穿”，或在支持的宿主选择 `design-reference`。检索能力取决于当前宿主，支持公开网页与用户提供资料。验证命令、实查案例与 RED Skill 候选包说明见 [测试记录](tests/design-reference/README.md)。
+直接说“为 30㎡ 鞋履快闪找案例，重点看陈列与试穿”，或在支持的宿主选择 `design-reference`。从小红书复制口令后，在你的 AI 工具中粘贴并附上项目问题，也可以先发送口令再补问。检索取决于该工具是否能联网和打开来源。验证命令、实查案例与 RED Skill 候选包说明见 [测试记录](tests/design-reference/README.md)。
 
 ## Safety
 

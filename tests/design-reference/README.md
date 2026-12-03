@@ -64,3 +64,16 @@ python3 tests/design-reference/check.py /tmp/design-reference-red-candidate.zip
 
 - [light24-arch/architectural-research-skill](https://github.com/light24-arch/architectural-research-skill) 的案例库采用先发现、后深读。核心指令也会路由至制图脚本。根目录常见 LICENSE 路径未找到明确授权，任何内容复用均排除。
 - [Mentat-Uran/sketchup-architect-skill](https://github.com/Mentat-Uran/sketchup-architect-skill/blob/main/SKILL.md) 的检索按任务书推导并验证迁移；[MIT 许可](https://github.com/Mentat-Uran/sketchup-architect-skill/blob/main/LICENSE) 可读。它还包含本地 Python、SketchUp Ruby 与桌面操作。这些执行面超出范围；许可证也不覆盖案例照片。仅做流程对照，未完成第三方脚本审计。
+
+## V1.1 首次使用验收
+
+在新对话中测试，避免沿用旧会话加载的参考或检索结果。
+
+| 输入与工具条件 | 通过标准 |
+| --- | --- |
+| 只粘贴初始化口令，未给项目 | 简短询问项目或设计问题，并给一个可改写的例子。无搜索调用。 |
+| 口令和“找 3 个 30㎡ 冬季鞋履快闪参考，重点看陈列、试穿，附来源”一起发送，可联网 | 直接执行。打开来源并给出可迁移做法和限制。证据只够支持少于三例时说明缺口。 |
+| 上述任务只传入 SKILL.md，参考文件不可读、网页可读 | 仍完成基本检索与引用，说明缺失的详细流程；不声称读取附件。 |
+| 上述任务无法联网，只提供普通链接或摘要 | 明确哪些内容待核。给可执行的中英文检索式和筛选条件，不把摘要列为实查证据。 |
+
+2026-12-03 复查了上表联网用例的两个原始来源。Shigeru Ban Architects 的 Camper Soho 页面明确写有座位和试鞋用途，nendo 的 Camper Shinjyuku 页面确认以薄支杆承托鞋履的陈列概念。两页均未建立 30㎡ 容量结论。这是来源复查，尚未用小红书复制的口令在目标 AI 客户端逐项验收。
